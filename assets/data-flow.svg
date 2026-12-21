@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07152b"/>
+      <stop offset="100%" stop-color="#171044"/>
+    </linearGradient>
+    <linearGradient id="line">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="430" rx="22" fill="url(#bg)"/>
+  <text x="450" y="45" fill="#e0f2fe" text-anchor="middle" font-size="24" font-family="Arial" font-weight="bold">DATA ENGINEERING PIPELINE</text>
+  <text x="450" y="72" fill="#94a3b8" text-anchor="middle" font-size="13" font-family="Arial">FROM RAW DATA TO BUSINESS INSIGHTS</text>
+
+  <g font-family="Arial" text-anchor="middle">
+    <g>
+      <rect x="45" y="135" width="180" height="95" rx="14" fill="#102d4c" stroke="#38bdf8" stroke-width="2"/>
+      <text x="135" y="175" fill="#7dd3fc" font-size="18" font-weight="bold">DATA SOURCES</text>
+      <text x="135" y="200" fill="#cbd5e1" font-size="13">Files • APIs • DB</text>
+    </g>
+    <g>
+      <rect x="260" y="135" width="180" height="95" rx="14" fill="#102d4c" stroke="#38bdf8" stroke-width="2"/>
+      <text x="350" y="175" fill="#7dd3fc" font-size="18" font-weight="bold">INGESTION</text>
+      <text x="350" y="200" fill="#cbd5e1" font-size="13">Collect • Stream</text>
+    </g>
+    <g>
+      <rect x="475" y="135" width="180" height="95" rx="14" fill="#20194c" stroke="#a78bfa" stroke-width="2"/>
+      <text x="565" y="175" fill="#c4b5fd" font-size="18" font-weight="bold">PROCESSING</text>
+      <text x="565" y="200" fill="#cbd5e1" font-size="13">Clean • Transform</text>
+    </g>
+    <g>
+      <rect x="690" y="135" width="165" height="95" rx="14" fill="#20194c" stroke="#a78bfa" stroke-width="2"/>
+      <text x="772" y="175" fill="#c4b5fd" font-size="18" font-weight="bold">STORAGE</text>
+      <text x="772" y="200" fill="#cbd5e1" font-size="13">Lake • Warehouse</text>
+    </g>
+  </g>
+
+  <g stroke="url(#line)" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M225 182 H260 M440 182 H475 M655 182 H690"/>
+    <path d="M772 230 V285 H565"/>
+    <path d="M565 230 V285 H350"/>
+  </g>
+  <g fill="#22d3ee">
+    <circle cx="225" cy="182" r="5"/>
+    <circle cx="440" cy="182" r="5"/>
+    <circle cx="655" cy="182" r="5"/>
+  </g>
+  <g font-family="Arial" text-anchor="middle">
+    <rect x="260" y="285" width="180" height="75" rx="13" fill="#172b4b" stroke="#38bdf8" stroke-width="2"/>
+    <text x="350" y="315" fill="#7dd3fc" font-size="17" font-weight="bold">ANALYTICS</text>
+    <text x="350" y="338" fill="#cbd5e1" font-size="13">Reports • Insights</text>
+    <rect x="475" y="285" width="180" height="75" rx="13" fill="#302052" stroke="#a78bfa" stroke-width="2"/>
+    <text x="565" y="315" fill="#c4b5fd" font-size="17" font-weight="bold">VISUALIZATION</text>
+    <text x="565" y="338" fill="#cbd5e1" font-size="13">Dashboards</text>
+  </g>
+  <text x="450" y="405" fill="#94a3b8" text-anchor="middle" font-size="14" font-family="Arial">BUILD • PROCESS • STORE • ANALYZE</text>
+</svg>
