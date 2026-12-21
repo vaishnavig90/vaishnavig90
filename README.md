@@ -7,9 +7,15 @@
 <a href="https://github.com/vaishnavig90">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+
+<a href="https://www.linkedin.com/in/www.linkedin.com/in/vaishnavi-gade-004ab4297/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
 <a href="https://github.com/vaishnavig90?tab=repositories">
 <img src="https://img.shields.io/badge/Repositories-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
 </a>
+
 <img src="https://komarev.com/ghpvc/?username=vaishnavig90&label=Profile+Views&style=for-the-badge&color=7C3AED" alt="Profile views"/>
 
 </div>
@@ -25,7 +31,6 @@ I enjoy building data-driven solutions, exploring modern technologies, and learn
 - 🔭 Interested in Data Engineering and data pipelines.
 - 🌱 Exploring Big Data technologies and ETL workflows.
 - 🐍 Working with Python and SQL.
-- ☁️ Interested in AWS and Cloud Computing.
 - 📊 Exploring Data Analytics and Visualization.
 - 🤝 Open to collaboration and learning opportunities.
 
@@ -44,7 +49,6 @@ developer = {
     "currently_learning": [
         "ETL Workflows",
         "Data Pipeline Architecture",
-        "Cloud Data Engineering"
     ],
     "goal": "Build scalable data-driven solutions"
 }
@@ -91,16 +95,6 @@ developer = {
 
 ---
 
-## 🏗️ Data Engineering Architecture
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/vaishnavig90/vaishnavig90/main/assets/data-flow.svg" width="100%" alt="Data Engineering Architecture"/>
-
-</div>
-
----
-
 ## 🛠️ Technical Skills
 
 <div align="center">
@@ -123,6 +117,14 @@ developer = {
 <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
 <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
 <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/vaishnavig90/vaishnavig90/main/assets/ticker-blue.svg" width="100%" alt="Animated data engineering ticker"/>
 
 </div>
 
@@ -155,8 +157,6 @@ developer = {
 ---
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/vaishnavig90/vaishnavig90/main/assets/ticker-blue.svg" width="100%" alt="Animated data engineering ticker"/>
 
 ### 💜 Building the Future, One Data Pipeline at a Time.
 
