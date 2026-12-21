@@ -1,16 +1,16 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1D4ED8,100:7C3AED&height=180&section=header&text=VAISHNAVI%20GADE&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%" alt="Vaishnavi Gade"/>
+<img src="https://raw.githubusercontent.com/vaishnavig90/vaishnavig90/main/assets/hero_blue.svg" width="100%" alt="Vaishnavi Gade - Data Engineer"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=1100&color=60A5FA&center=true&vCenter=true&width=800&lines=Data+Engineering+%7C+Big+Data;Python+%7C+SQL+%7C+Cloud;Exploring+Distributed+Systems;Building+Data+Driven+Solutions;Turning+Raw+Data+Into+Insights" alt="Typing animation"/>
 
 <a href="https://github.com/vaishnavig90">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://github.com/vaishnavig90?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-1D4ED8?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Repositories-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=vaishnavig90&label=Profile+Views&style=for-the-badge&color=7C3AED"/>
+<img src="https://komarev.com/ghpvc/?username=vaishnavig90&label=Profile+Views&style=for-the-badge&color=7C3AED" alt="Profile views"/>
 
 </div>
 
@@ -18,15 +18,15 @@
 
 ## 👩‍💻 About Me
 
-I'm **Vaishnavi Gade**, a Data Engineer interested in Big Data Analytics, Data Engineering, Distributed Systems, and Cloud Computing.
+Hello! I'm **Vaishnavi Gade**, a Data Engineer interested in Big Data Analytics, Data Engineering, Distributed Systems, and Cloud Computing.
 
-I enjoy building data-driven solutions, understanding distributed technologies, and exploring reliable approaches to processing and managing data.
+I enjoy building data-driven solutions, exploring modern technologies, and learning how scalable data systems work.
 
-- 🔭 Interested in batch and streaming data pipelines.
+- 🔭 Interested in Data Engineering and data pipelines.
 - 🌱 Exploring Big Data technologies and ETL workflows.
 - 🐍 Working with Python and SQL.
-- ☁️ Interested in cloud computing and AWS.
-- 📊 Exploring analytics and data visualization.
+- ☁️ Interested in AWS and Cloud Computing.
+- 📊 Exploring Data Analytics and Visualization.
 - 🤝 Open to collaboration and learning opportunities.
 
 ```python
@@ -42,10 +42,9 @@ developer = {
         "Data Analytics"
     ],
     "currently_learning": [
-        "Data Pipeline Architecture",
         "ETL Workflows",
-        "Cloud Data Engineering",
-        "Big Data Technologies"
+        "Data Pipeline Architecture",
+        "Cloud Data Engineering"
     ],
     "goal": "Build scalable data-driven solutions"
 }
@@ -57,7 +56,7 @@ developer = {
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vaishnavig90/vaishnavig90/main/assets/activity.svg" width="100%" alt="Vaishnavi's GitHub activity over the last 30 days"/>
+<img src="https://raw.githubusercontent.com/vaishnavig90/vaishnavig90/main/assets/activity.svg" width="100%" alt="GitHub activity chart"/>
 
 </div>
 
@@ -68,49 +67,27 @@ developer = {
 | Project | Description | Technologies |
 |---|---|---|
 | [CareCost Health Insurance](https://github.com/vaishnavig90/CareCost-Health-Insurance) | Healthcare insurance cost prediction | Python, ML |
-| [EDA Capstone](https://github.com/vaishnavig90/EDA--Capstone) | Exploratory data analysis | Python, Pandas |
+| [EDA Capstone](https://github.com/vaishnavig90/EDA--Capstone) | Exploratory Data Analysis | Python, Pandas |
 | [Travel Planner Bot](https://github.com/vaishnavig90/Travel-Planner-Bot) | Travel planning application | Python |
 | [CDAC BDA](https://github.com/vaishnavig90/cdac_bda) | Big Data Analytics project work | Big Data |
 
 <div align="center">
 
 <a href="https://github.com/vaishnavig90?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/>
 </a>
 
 </div>
 
 ---
 
-## ⚡ Distributed Data Processing
+## ⚡ Data Engineering Pipeline
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,aws,docker,mysql,linux" alt="Technology icons"/>
+<img src="https://raw.githubusercontent.com/vaishnavig90/vaishnavig90/main/assets/data-pipeline.svg" width="100%" alt="Data Engineering Pipeline"/>
 
 </div>
-
-```text
-              DATA SOURCES
-                   |
-                   v
-             DATA INGESTION
-                   |
-                   v
-          DISTRIBUTED PROCESSING
-                   |
-                   v
-             TRANSFORMATION
-                   |
-                   v
-              DATA STORAGE
-                   |
-                   v
-               ANALYTICS
-                   |
-                   v
-            BUSINESS INSIGHTS
-```
 
 ---
 
@@ -118,7 +95,7 @@ developer = {
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vaishnavig90/vaishnavig90/main/assets/data-flow.svg" width="100%" alt="Data engineering pipeline"/>
+<img src="https://raw.githubusercontent.com/vaishnavig90/vaishnavig90/main/assets/data-flow.svg" width="100%" alt="Data Engineering Architecture"/>
 
 </div>
 
@@ -171,16 +148,18 @@ developer = {
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vaishnavig90/vaishnavig90/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
-
-<a href="https://github.com/vaishnavig90?tab=overview">View My Contribution History</a>
+<img src="https://raw.githubusercontent.com/vaishnavig90/vaishnavig90/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
 
 </div>
 
+---
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:2563EB,100:7C3AED&height=120&section=footer" width="100%" alt="Footer"/>
+<img src="https://raw.githubusercontent.com/vaishnavig90/vaishnavig90/main/assets/ticker-blue.svg" width="100%" alt="Animated data engineering ticker"/>
 
 ### 💜 Building the Future, One Data Pipeline at a Time.
+
+<a href="https://github.com/vaishnavig90">Visit My GitHub Profile</a>
 
 </div>
