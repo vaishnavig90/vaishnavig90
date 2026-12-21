@@ -1,1 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="340" viewBox="0 0 1100 340">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#050711"/>
+      <stop offset="1" stop-color="#11112B"/>
+    </linearGradient>
+    <linearGradient id="blue">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="purple">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
 
+  <rect width="1100" height="340" rx="18" fill="url(#bg)"/>
+  <text x="40" y="38" fill="#A78BFA" font-size="18" font-family="monospace" font-weight="bold">DATA ENGINEERING // PIPELINE MONITOR</text>
+  <text x="1040" y="38" fill="#4ADE80" text-anchor="end" font-size="12" font-family="monospace">● SYSTEM ONLINE</text>
+
+  <g stroke="#27345A" stroke-width="2" fill="none">
+    <path d="M185 160 H275 M405 160 H495 M625 160 H715 M845 160 H915"/>
+  </g>
+  <g stroke="url(#blue)" stroke-width="2" fill="none" stroke-dasharray="7 10">
+    <path d="M185 160 H275 M405 160 H495 M625 160 H715 M845 160 H915"/>
+  </g>
+
+  <g fill="#60A5FA" filter="url(#glow)">
+    <circle r="5"><animateMotion dur="2s" repeatCount="indefinite" path="M185 160 H275"/></circle>
+    <circle r="5"><animateMotion dur="2.5s" repeatCount="indefinite" path="M405 160 H495"/></circle>
+    <circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite" path="M625 160 H715"/></circle>
+    <circle r="5"><animateMotion dur="2.4s" repeatCount="indefinite" path="M845 160 H915"/></circle>
+  </g>
+
+  <g font-family="monospace" text-anchor="middle">
+    <g>
+      <rect x="45" y="105" width="140" height="110" rx="12" fill="#111D35" stroke="#3B82F6" stroke-width="2"/>
+      <text x="115" y="145" fill="#60A5FA" font-size="23">▤</text>
+      <text x="115" y="172" fill="#FFFFFF" font-size="14">SOURCES</text>
+      <text x="115" y="192" fill="#94A3B8" font-size="10">APIs / DB / Files</text>
+    </g>
+    <g>
+      <rect x="275" y="105" width="130" height="110" rx="12" fill="#20143B" stroke="#8B5CF6" stroke-width="2"/>
+      <text x="340" y="145" fill="#C4B5FD" font-size="23">⇄</text>
+      <text x="340" y="172" fill="#FFFFFF" font-size="14">INGESTION</text>
+      <text x="340" y="192" fill="#C4B5FD" font-size="10">Kafka / ETL</text>
+    </g>
+    <g>
+      <rect x="495" y="105" width="130" height="110" rx="12" fill="#111D35" stroke="#3B82F6" stroke-width="2"/>
+      <text x="560" y="145" fill="#60A5FA" font-size="23">⚙</text>
+      <text x="560" y="172" fill="#FFFFFF" font-size="14">PROCESSING</text>
+      <text x="560" y="192" fill="#94A3B8" font-size="10">Python / Spark</text>
+    </g>
+    <g>
+      <rect x="715" y="105" width="130" height="110" rx="12" fill="#20143B" stroke="#8B5CF6" stroke-width="2"/>
+      <text x="780" y="145" fill="#C4B5FD" font-size="23">▤</text>
+      <text x="780" y="172" fill="#FFFFFF" font-size="14">STORAGE</text>
+      <text x="780" y="192" fill="#C4B5FD" font-size="10">Lake / Warehouse</text>
+    </g>
+    <g>
+      <rect x="915" y="105" width="145" height="110" rx="12" fill="#111D35" stroke="#3B82F6" stroke-width="2"/>
+      <g fill="#60A5FA">
+        <rect x="962" y="135" width="12" height="18"/>
+        <rect x="980" y="125" width="12" height="28"/>
+        <rect x="998" y="116" width="12" height="37"/>
+      </g>
+      <text x="987" y="177" fill="#FFFFFF" font-size="14">POWER BI</text>
+      <text x="987" y="195" fill="#94A3B8" font-size="10">Analytics</text>
+    </g>
+  </g>
+
+  <g fill="#A78BFA" font-family="monospace" font-size="12">
+    <text x="50" y="270">01 / INGEST</text>
+    <text x="270" y="270">02 / TRANSFORM</text>
+    <text x="495" y="270">03 / PROCESS</text>
+    <text x="715" y="270">04 / STORE</text>
+    <text x="915" y="270">05 / VISUALIZE</text>
+  </g>
+  <text x="550" y="310" fill="#64748B" text-anchor="middle" font-family="monospace" font-size="12">RAW DATA → PROCESSED DATA → BUSINESS INTELLIGENCE</text>
+</svg>
