@@ -49,6 +49,18 @@ Hello! I'm **Vaishnavi Gade**, an aspiring **Data Engineer** passionate about bu
 
 ---
 
+## 📈 My GitHub Activity
+
+<div align="center">
+
+<img
+  src="https://raw.githubusercontent.com/vaishnavig90/vaishnavig90/main/assets/activity.svg"
+  width="100%"
+  alt="Vaishnavi's GitHub activity over the last 30 days"
+/>
+
+</div>
+
 ## 🚀 Featured Projects
 
 <div align="center">
